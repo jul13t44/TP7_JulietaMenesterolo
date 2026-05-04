@@ -1,0 +1,54 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+  background-color: #b6f06b; /* verde claro */
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    height: 100vh;
+}
+
+.card.simple {
+    background-color: #9e9e9e;
+    padding: 40px;
+}
+
+.card.simple .inner {
+    background-color: #e6e6e6;
+    padding: 60px 80px;
+}
+
+.card.simple h1 {
+    margin: 0;
+    font-size: 24px;
+    letter-spacing: 2px;
+}
+
+.card.detailed {
+    background-color: #e6e6e6;
+    padding: 40px 30px;
+    width: 260px;
+    text-align: center;
+    position: relative;
+}
+
+.card.detailed .flower {
+    width: 60px;
+    margin-bottom: 10px;
+}
+
+.card.detailed h1 {
+    margin: 10px 0;
+    font-size: 24px;
+    letter-spacing: 2px;
+}
+
+.card.detailed p {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.5;
+}
